@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", sans-serif;
+  --color-pink-baby: #f9a8d4;
+  --color-pink-baby-dark: #ec4899;
+  --color-blue-baby: #93c5fd;
+  --color-blue-baby-dark: #3b82f6;
+}
+
+body {
+  @apply bg-gradient-to-br from-pink-100 via-white to-blue-100 min-h-screen;
+}
